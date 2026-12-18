@@ -1,0 +1,5 @@
+{
+  "name": "clear-slate",
+  "owner": { "name": "kurtwp" },
+  "plugins": [{ "name": "clear-slate", "source": "./" }]
+}
